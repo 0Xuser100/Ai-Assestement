@@ -1,0 +1,8 @@
+{
+  "type": "email",
+  "recipient": "ahmed22@gmail.com",
+  "subject": "Meeting Notification",
+  "body": "Hi Ahmed,\n\nI wanted to let you know that I have scheduled a meeting with Mahmoud tomorrow at 12 PM to discuss fixing an issue in the app.\n\nBest regards,\n[Your Name]",
+  "created_at": "2025-08-28 16:12:55",
+  "status": "sent"
+}
